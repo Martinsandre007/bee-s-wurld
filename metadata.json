@@ -1,0 +1,7 @@
+{
+  "name": "BEE's WURLD",
+  "description": "A premium platform for authors to draft, format, and publish books as NFTs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
